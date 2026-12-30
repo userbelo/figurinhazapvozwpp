@@ -1,0 +1,51 @@
+{
+  "redirects": [
+    {
+      "source": "/index.html",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/figurrinhascomaudioss.lovable.app/index.html",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/figurrinhascomaudioss.lovable.app/privacidade.html",
+      "destination": "/privacidade",
+      "permanent": true
+    },
+    {
+      "source": "/figurrinhascomaudioss.lovable.app/obrigado.html",
+      "destination": "/obrigado.html",
+      "permanent": true
+    },
+    {
+      "source": "/privacidade.html",
+      "destination": "/privacidade",
+      "permanent": true
+    }
+  ],
+  "rewrites": [
+    {
+      "source": "/assets/:path*",
+      "destination": "/figurrinhascomaudioss.lovable.app/assets/:path*"
+    },
+    {
+      "source": "/__l5e/:path*",
+      "destination": "/figurrinhascomaudioss.lovable.app/__l5e/:path*"
+    },
+    {
+      "source": "/favicon.svg",
+      "destination": "/figurrinhascomaudioss.lovable.app/favicon.svg"
+    },
+    {
+      "source": "/privacidade",
+      "destination": "/figurrinhascomaudioss.lovable.app/privacidade.html"
+    },
+    {
+      "source": "/obrigado.html",
+      "destination": "/figurrinhascomaudioss.lovable.app/obrigado.html"
+    }
+  ]
+}

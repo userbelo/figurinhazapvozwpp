@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <meta name="robots" content="noindex, nofollow"/>
+  <meta name="description" content="Obrigado por fazer parte da resenha. Veja como acessar seu pacote de figurinhas com áudio."/>
+  <title>Obrigado pela compra — Figurinhas com áudio</title>
+  <link rel="stylesheet" href="assets/styles-BCoqN6C0.css"/>
+  <link rel="preconnect" href="https://fonts.googleapis.com/"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin="anonymous"/>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&amp;family=DM+Sans:wght@400;500;600;650;700;750;800;850&amp;display=swap"/>
+  <script>window.consentAskEverywhere = false;</script>
+  <!-- Evento de compra; a Cakto deve direcionar para esta página após aprovar o pagamento. -->
+  <script src="/assets/kwai-pixel.js" data-event="EVENT_PURCHASE" defer></script>
+  <style>
+    body {
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      background:
+        radial-gradient(ellipse at 50% 0, var(--secondary), transparent 58%),
+        var(--background);
+    }
+
+    .thankyou-header {
+      min-height: 78px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    .thankyou-header > a:last-child {
+      color: var(--muted-foreground);
+      font-size: 12px;
+      font-weight: 700;
+    }
+
+    .thankyou-main {
+      width: 100%;
+      flex: 1;
+      display: grid;
+      place-items: center;
+      padding-block: clamp(36px, 7vw, 84px);
+    }
+
+    .thankyou-card {
+      width: min(800px, calc(100% - 40px));
+      padding: clamp(26px, 6vw, 64px);
+      border: 1px solid var(--border);
+      border-radius: 22px;
+      background: var(--card);
+      box-shadow: var(--shadow-soft);
+      text-align: center;
+    }
+
+    .thankyou-icon {
+      width: 68px;
+      height: 68px;
+      display: grid;
+      place-items: center;
+      margin: 0 auto 22px;
+      border-radius: 20px;
+      background: var(--secondary);
+      color: var(--primary);
+    }
+
+    .thankyou-icon svg {
+      width: 35px;
+      height: 35px;
+    }
+
+    .thankyou-card h1 {
+      margin: 14px 0;
+      font-size: clamp(42px, 8vw, 72px);
+      line-height: .92;
+    }
+
+    .thankyou-card h1 span {
+      color: var(--primary);
+    }
+
+    .thankyou-intro {
+      max-width: 510px;
+      margin: 0 auto;
+      color: var(--muted-foreground);
+      font-size: 15px;
+      line-height: 1.75;
+    }
+
+    .thankyou-next {
+      max-width: 580px;
+      display: grid;
+      gap: 12px;
+      margin: 32px auto 0;
+      text-align: left;
+    }
+
+    .thankyou-step {
+      display: flex;
+      align-items: flex-start;
+      gap: 14px;
+      padding: 17px;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      background: var(--background);
+    }
+
+    .thankyou-step-number {
+      width: 28px;
+      height: 28px;
+      flex: 0 0 28px;
+      display: grid;
+      place-items: center;
+      border-radius: 50%;
+      background: var(--secondary);
+      color: var(--primary);
+      font-size: 12px;
+      font-weight: 800;
+    }
+
+    .thankyou-step strong {
+      display: block;
+      margin-bottom: 3px;
+      font-size: 13px;
+    }
+
+    .thankyou-step p {
+      color: var(--muted-foreground);
+      font-size: 12px;
+      line-height: 1.65;
+    }
+
+    .thankyou-actions {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 12px;
+      margin-top: 28px;
+    }
+
+    .thankyou-actions .cta {
+      min-height: 48px;
+      font-size: 11px;
+    }
+
+    .thankyou-secondary {
+      min-height: 48px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 12px 20px;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      color: var(--foreground);
+      font-size: 11px;
+      font-weight: 800;
+      transition: border-color .2s, background .2s;
+    }
+
+    .thankyou-secondary:hover {
+      border-color: var(--primary);
+      background: var(--secondary);
+    }
+
+    .thankyou-support {
+      margin-top: 23px;
+      color: var(--muted-foreground);
+      font-size: 11px;
+    }
+
+    .thankyou-support a {
+      color: var(--primary);
+      font-weight: 750;
+    }
+
+    .thankyou-footer {
+      padding-top: 18px;
+      padding-bottom: 22px;
+      border-top: 1px solid var(--border);
+      color: var(--muted-foreground);
+      text-align: center;
+      font-size: 10px;
+    }
+
+    .thankyou-footer a {
+      color: var(--primary);
+      font-weight: 700;
+    }
+
+    @media (max-width: 520px) {
+      .thankyou-header {
+        min-height: 68px;
+      }
+
+      .thankyou-header .brand {
+        font-size: 16px;
+      }
+
+      .thankyou-card {
+        width: min(800px, calc(100% - 28px));
+        padding: 30px 20px;
+        border-radius: 16px;
+      }
+
+      .thankyou-card h1 {
+        font-size: clamp(39px, 12vw, 56px);
+      }
+
+      .thankyou-intro {
+        font-size: 13px;
+      }
+
+      .thankyou-step {
+        padding: 14px 12px;
+      }
+
+      .thankyou-actions {
+        flex-direction: column;
+      }
+
+      .thankyou-actions .cta,
+      .thankyou-actions .thankyou-secondary {
+        width: 100%;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="shell thankyou-header">
+      <a class="brand" href="/" aria-label="Figurinhas com áudio — página inicial">
+        <span class="brand-mark" aria-hidden="true">
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M2 10v3"></path><path d="M6 6v11"></path><path d="M10 3v18"></path><path d="M14 8v7"></path><path d="M18 5v13"></path><path d="M22 10v3"></path>
+          </svg>
+        </span>
+        <span>figurinhas<span class="brand-green">comáudio.</span></span>
+      </a>
+      <a href="mailto:suporte@figcomaudio.com.br">Precisa de ajuda?</a>
+    </div>
+  </header>
+
+  <main class="thankyou-main">
+    <section class="thankyou-card" aria-labelledby="thankyou-title">
+      <div class="thankyou-icon" aria-hidden="true">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M20 6 9 17l-5-5"></path>
+        </svg>
+      </div>
+      <span class="eyebrow">PAGAMENTO CONCLUÍDO</span>
+      <h1 id="thankyou-title">OBRIGADO POR<br/><span>FAZER PARTE!</span></h1>
+      <p class="thankyou-intro">Sua próxima resenha já tem trilha sonora. Obrigado por escolher as Figurinhas com Áudio!</p>
+
+      <div class="thankyou-next" aria-label="Próximos passos">
+        <div class="thankyou-step">
+          <span class="thankyou-step-number">1</span>
+          <div>
+            <strong>Acesse os detalhes do seu pedido</strong>
+            <p>Após a confirmação do pagamento, a Cakto libera na página do pedido o botão de acesso ao canal exclusivo do WhatsApp.</p>
+          </div>
+        </div>
+        <div class="thankyou-step">
+          <span class="thankyou-step-number">2</span>
+          <div>
+            <strong>Entre no canal e aproveite</strong>
+            <p>Salve suas figurinhas favoritas, compartilhe com os amigos e deixe suas conversas muito mais divertidas.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="thankyou-actions">
+        <a class="cta" href="https://wa.me/5521964579176?text=Oi%20acabei%20de%20garantir%20minhas%20figurinhas%20com%20audio,%20libera%20o%20acesso." target="_blank" rel="noopener noreferrer">COMPARTILHAR A RESENHA</a>
+        <a class="thankyou-secondary" href="/">VOLTAR À PÁGINA PRINCIPAL</a>
+      </div>
+      <p class="thankyou-support">Dúvidas sobre o acesso? <a href="mailto:suporte@figcomaudio.com.br">Estamos aqui para ajudar.</a></p>
+    </section>
+  </main>
+
+  <footer class="shell thankyou-footer">
+    <p>Figurinhas com áudio. Resenha com personalidade. <a href="/privacidade">Privacidade e publicidade</a></p>
+  </footer>
+</body>
+</html>

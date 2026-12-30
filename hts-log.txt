@@ -1,0 +1,15 @@
+HTTrack3.50-5 launched on Wed, 30 Dec 2026 01:41:52 at https://figurrinhascomaudioss.lovable.app/ +*.png +*.gif +*.jpg +*.jpeg +*.css +*.js -ad.doubleclick.net/* -mime:application/foobar
+(winhttrack -qwC2%Ps2u1%s%uN0%I0p3DaK0H0%kf2%f#f -F "Mozilla/5.0 (compatible; HTTrack; +https://www.httrack.com/)" -%F "<!-- Mirrored from {url} by HTTrack Website Copier/3.x [XR&CO], {date} -->" -%l "pt_BR, en, *" https://figurrinhascomaudioss.lovable.app/ -O1 "C:\HTTPS SITE\gov\figurinhas zap" +*.png +*.gif +*.jpg +*.jpeg +*.css +*.js -ad.doubleclick.net/* -mime:application/foobar )
+
+Information, Warnings and Errors reported for this mirror:
+note:	the hts-log.txt file, and hts-cache folder, may contain sensitive information,
+	such as username/password authentication for websites mirrored in this project
+	do not share these files/folders if you want these information to remain private
+
+01:42:04	Warning: 	Temporary Redirect for https://figurrinhascomaudioss.lovable.app/__l5e/
+01:42:04	Warning: 	File has moved from https://figurrinhascomaudioss.lovable.app/__l5e/ to /__l5e
+01:42:05	Error: 	"Not Found" (404) at link https://figurrinhascomaudioss.lovable.app/__l5e (from https://figurrinhascomaudioss.lovable.app/__l5e/)
+
+HTTrack Website Copier/3.50-5 mirror complete in 13 seconds : 19 links scanned, 16 files written (4512362 bytes overall) [4072972 bytes received at 313305 bytes/sec], 651333 bytes transferred using HTTP compression in 11 files, ratio 29%, 6.3 requests per connection
+(1 errors, 2 warnings, 0 messages)
+(Some links above the start directory were not mirrored. Pass -B (--can-go-up-and-down) to mirror them.)
